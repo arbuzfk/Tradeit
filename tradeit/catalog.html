@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог вещей - TradeIt</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">TradeIt</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="btn-nav">Главная</a></li>
+                <li><a href="catalog.html" class="btn-nav active">Каталог вещей</a></li>
+                <li><a href="add.html" class="btn-nav">Добавить объявление</a></li>
+                <li><a href="login.html" class="btn-nav btn-login">Войти</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="catalog-section">
+            <h2>Каталог вещей</h2>
+            <div class="filter-bar">
+                <input type="text" placeholder="Поиск по названию..." class="search-input">
+                <select class="filter-select">
+                    <option value="">Все категории</option>
+                    <option value="books">Учебники и книги</option>
+                    <option value="stationery">Канцелярия</option>
+                    <option value="sports">Спорт инвентарь</option>
+                    <option value="uniform">Школьная форма</option>
+                </select>
+                <select class="filter-select">
+                    <option value="">Тип сделки</option>
+                    <option value="sell">Продажа</option>
+                    <option value="exchange">Обмен</option>
+                </select>
+            </div>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSinGgNLWRwexODIz2DRhC3yvypGDCArej3C__VYwQBlfuOzLk0h6aIos5y&s=10" alt="Учебник">
+                    <h3>Математика 9 класс</h3>
+                    <p>Учебник в отличном состоянии</p>
+                    <div class="card-footer">
+                        <span class="price">200 ₽</span>
+                        <span class="type">Продажа</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://vogazeta.ru/uploads/full_size_1625574310-fc8550f803b81fa5feb1432f0df9d67d.jpg" alt="Канцелярия">
+                    <h3>Набор ручек</h3>
+                    <p>10 синих ручек, новые</p>
+                    <div class="card-footer">
+                        <span class="price">150 ₽</span>
+                        <span class="type">Продажа</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTt866opKJFSeb70-ywUg5Lrp3pgruO_9z0IJFSNhdTARCXNuvmEV28K4X&s=10" alt="Мяч">
+                    <h3>Футбольный мяч</h3>
+                    <p>Почти новый, обмен на баскетбольный</p>
+                    <div class="card-footer">
+                        <span class="price">Обмен</span>
+                        <span class="type">Обмен</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSinGgNLWRwexODIz2DRhC3yvypGDCArej3C__VYwQBlfuOzLk0h6aIos5y&s=10" alt="Форма">
+                    <h3>Школьная форма</h3>
+                    <p>Костюм для мальчика, размер 44</p>
+                    <div class="card-footer">
+                        <span class="price">500 ₽</span>
+                        <span class="type">Продажа</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://vogazeta.ru/uploads/full_size_1625574310-fc8550f803b81fa5feb1432f0df9d67d.jpg" alt="Тетради">
+                    <h3>Тетради 48 листов</h3>
+                    <p>5 штук, в клетку</p>
+                    <div class="card-footer">
+                        <span class="price">100 ₽</span>
+                        <span class="type">Продажа</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTt866opKJFSeb70-ywUg5Lrp3pgruO_9z0IJFSNhdTARCXNuvmEV28K4X&s=10" alt="Скакалка">
+                    <h3>Скакалка</h3>
+                    <p>Новая, не использовалась</p>
+                    <div class="card-footer">
+                        <span class="price">80 ₽</span>
+                        <span class="type">Продажа</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
